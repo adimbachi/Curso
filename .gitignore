@@ -1,0 +1,3 @@
+#ignorar carpetas como .env
+#o si trabajas algo como no se node o java que necesites ocultar en el repositorio
+.env
